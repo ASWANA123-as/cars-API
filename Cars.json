@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "name": "Tesla Model 3",
+    "brand": "Tesla",
+    "type": "Sedan",
+    "seats": 5,
+    "fuel": "Electric",
+    "pricePerDay": 4500,
+    "transmission": "Automatic",
+    "image": "https://www.tesla.com/sites/default/files/modelsx-new/social/model-3-hero-social.jpg"
+  },
+  {
+    "id": 2,
+    "name": "BMW X5",
+    "brand": "BMW",
+    "type": "SUV",
+    "seats": 7,
+    "fuel": "Petrol",
+    "pricePerDay": 6800,
+    "transmission": "Automatic",
+    "image": "https://www.bmwusa.com/content/dam/bmwusa/X5/2024/Overview/BMW-MY24-X5-Overview-01.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Audi A6",
+    "brand": "Audi",
+    "type": "Sedan",
+    "seats": 5,
+    "fuel": "Diesel",
+    "pricePerDay": 5200,
+    "transmission": "Automatic",
+    "image": "https://www.audi.in/dam/nemo/models/a6/a6-limousine/my-2024/overview/1920x1080-gallery/1920x1080_DSC09069.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Hyundai Creta",
+    "brand": "Hyundai",
+    "type": "SUV",
+    "seats": 5,
+    "fuel": "Petrol",
+    "pricePerDay": 2500,
+    "transmission": "Manual",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Creta/10976/1690860666148/front-left-side-47.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Maruti Swift",
+    "brand": "Maruti Suzuki",
+    "type": "Hatchback",
+    "seats": 5,
+    "fuel": "Petrol",
+    "pricePerDay": 1800,
+    "transmission": "Manual",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Swift/10967/1690860442033/front-left-side-47.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Toyota Innova Crysta",
+    "brand": "Toyota",
+    "type": "MPV",
+    "seats": 7,
+    "fuel": "Diesel",
+    "pricePerDay": 4000,
+    "transmission": "Manual",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Innova-Crysta/10990/1690860987776/front-left-side-47.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Kia Seltos",
+    "brand": "Kia",
+    "type": "SUV",
+    "seats": 5,
+    "fuel": "Petrol",
+    "pricePerDay": 2800,
+    "transmission": "Manual",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/Seltos/11002/1690860763842/front-left-side-47.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Honda City",
+    "brand": "Honda",
+    "type": "Sedan",
+    "seats": 5,
+    "fuel": "Petrol",
+    "pricePerDay": 2300,
+    "transmission": "Manual",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Honda/City/10983/1690860533294/front-left-side-47.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Ford Endeavour",
+    "brand": "Ford",
+    "type": "SUV",
+    "seats": 7,
+    "fuel": "Diesel",
+    "pricePerDay": 5000,
+    "transmission": "Automatic",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/44723/ford-endeavour-facelift-right-front-three-quarter7.jpeg"
+  },
+  {
+    "id": 10,
+    "name": "Mercedes-Benz C-Class",
+    "brand": "Mercedes",
+    "type": "Luxury Sedan",
+    "seats": 5,
+    "fuel": "Petrol",
+    "pricePerDay": 8500,
+    "transmission": "Automatic",
+    "image": "https://www.mercedes-benz.com/en/vehicles/passenger-cars/c-class/_jcr_content/root/slider/sliderchilditems/slideritem/image/MQ6-12-image-20230317113713/01-mercedes-benz-c-class-saloon-2021-v206-3400x1440.jpeg"
+  },
+  {
+    "id": 11,
+    "name": "Jeep Compass",
+    "brand": "Jeep",
+    "type": "SUV",
+    "seats": 5,
+    "fuel": "Diesel",
+    "pricePerDay": 3500,
+    "transmission": "Manual",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Compass/11011/1690860812563/front-left-side-47.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Mahindra Thar",
+    "brand": "Mahindra",
+    "type": "SUV",
+    "seats": 4,
+    "fuel": "Diesel",
+    "pricePerDay": 3000,
+    "transmission": "Manual",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Thar/10985/1690860551897/front-left-side-47.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Skoda Superb",
+    "brand": "Skoda",
+    "type": "Sedan",
+    "seats": 5,
+    "fuel": "Petrol",
+    "pricePerDay": 4200,
+    "transmission": "Automatic",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Superb/10997/1690860707251/front-left-side-47.jpg"
+  },
+  {
+    "id": 14,
+    "name": "MG Hector",
+    "brand": "MG",
+    "type": "SUV",
+    "seats": 5,
+    "fuel": "Petrol",
+    "pricePerDay": 3200,
+    "transmission": "Manual",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Hector/10994/1690860639265/front-left-side-47.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Volkswagen Polo",
+    "brand": "Volkswagen",
+    "type": "Hatchback",
+    "seats": 5,
+    "fuel": "Petrol",
+    "pricePerDay": 2000,
+    "transmission": "Manual",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volkswagen/Polo/10999/1690860727137/front-left-side-47.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Renault Duster",
+    "brand": "Renault",
+    "type": "SUV",
+    "seats": 5,
+    "fuel": "Diesel",
+    "pricePerDay": 2700,
+    "transmission": "Manual",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Renault/Duster/10996/1690860694431/front-left-side-47.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Jaguar XF",
+    "brand": "Jaguar",
+    "type": "Luxury Sedan",
+    "seats": 5,
+    "fuel": "Petrol",
+    "pricePerDay": 9000,
+    "transmission": "Automatic",
+    "image": "https://cars.usnews.com/static/images/Auto/izmo/347682/2015_jaguar_xf_angularfront.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Nissan Magnite",
+    "brand": "Nissan",
+    "type": "SUV",
+    "seats": 5,
+    "fuel": "Petrol",
+    "pricePerDay": 2400,
+    "transmission": "Manual",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Nissan/Magnite/11005/1690860746383/front-left-side-47.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Volvo XC60",
+    "brand": "Volvo",
+    "type": "Luxury SUV",
+    "seats": 5,
+    "fuel": "Diesel",
+    "pricePerDay": 7500,
+    "transmission": "Automatic",
+    "image": "https://www.volvocars.com/images/v/-/media/project/contentplatform/data/media/my23/xc60/xc60-gallery-4-16x9.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Porsche Cayenne",
+    "brand": "Porsche",
+    "type": "Luxury SUV",
+    "seats": 5,
+    "fuel": "Petrol",
+    "pricePerDay": 12000,
+    "transmission": "Automatic",
+    "image": "https://files.porsche.com/filestore/image/multimedia/none/970-2023-e3-2nd-gen-phase2/modelseries-suv-2023/normal/6966e1c0-7f87-11ed-80ef-005056bbdc38;sQ;twebp/porsche-normal.webp"
+  }
+]
